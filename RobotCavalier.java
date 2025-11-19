@@ -6,6 +6,7 @@ import java.util.Random;
  * @version (un numéro de version ou une date)
  */
 public class RobotCavalier extends Robot
+//C'est le mien !
 {
 
     /**
