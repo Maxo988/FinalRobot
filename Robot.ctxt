@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=Robot
+comment0.text=\r\n\ D\u00E9crivez\ votre\ classe\ Robot\ ici.\r\n\r\n\ @author\ (votre\ nom)\r\n\ @version\ (un\ num\u00E9ro\ de\ version\ ou\ une\ date)\r\n
+comment1.params=x\ y
+comment1.target=Robot(int,\ int)
+comment1.text=\r\n\ Constructeur\ d'objets\ de\ classe\ Robot\r\n
+comment2.params=
+comment2.target=Robot()
+comment3.params=posX
+comment3.target=void\ setX(int)
+comment4.params=posY
+comment4.target=void\ setY(int)
+comment5.params=
+comment5.target=int\ getX()
+comment6.params=
+comment6.target=int\ getY()
+comment7.params=
+comment7.target=java.lang.String\ getName()
+comment8.params=
+comment8.target=void\ move()
+comment9.params=
+comment9.target=java.lang.String\ affRobot()
+numComments=10

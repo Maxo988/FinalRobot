@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=RobotDisco
+comment0.text=\r\n\ D\u00E9crivez\ votre\ classe\ RobotDisco\ ici.\r\n\r\n\ @author\ (votre\ nom)\r\n\ @version\ (un\ num\u00E9ro\ de\ version\ ou\ une\ date)\r\n
+comment1.params=
+comment1.target=RobotDisco()
+comment1.text=\r\n\ Constructeur\ d'objets\ de\ classe\ RobotDisco\r\n
+comment2.params=x\ y
+comment2.target=RobotDisco(int,\ int)
+comment3.params=
+comment3.target=void\ changeColours()
+comment4.params=
+comment4.target=void\ move()
+numComments=5

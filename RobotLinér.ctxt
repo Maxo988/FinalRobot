@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=RobotLin\u00E9r
+comment0.text=\r\n\ D\u00E9crivez\ votre\ classe\ RobotLin\u00E9r\ ici.\r\n\r\n\ @author\ (votre\ nom)\r\n\ @version\ (un\ num\u00E9ro\ de\ version\ ou\ une\ date)\r\n
+comment1.params=direction\ x\ y
+comment1.target=RobotLin\u00E9r(int,\ int,\ int)
+comment1.text=\r\n\ Constructeur\ d'objets\ de\ classe\ RobotLin\u00E9r\r\n
+comment2.params=
+comment2.target=void\ move()
+comment2.text=\r\n\ Un\ exemple\ de\ m\u00E9thode\ -\ remplacez\ ce\ commentaire\ par\ le\ v\u00F4tre\r\n\r\n\ @param\ \ y\ \ \ le\ param\u00E8tre\ de\ la\ m\u00E9thode\r\n\ @return\ \ \ \ \ la\ somme\ de\ x\ et\ de\ y\r\n
+comment3.params=
+comment3.target=int\ getDirection()
+comment4.params=
+comment4.target=int\ getX()
+comment5.params=
+comment5.target=int\ getY()
+numComments=6
